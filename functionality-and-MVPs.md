@@ -1,9 +1,9 @@
-In **Cat Chaser**, users will play a game that you become a mouse and avoid cats running towards you.
- - [ ] User navigates a Mouse with their mouse
- - [ ] If the mouse hits one of cats, game is over
- - [ ] The game keeps continuing if the user navigates the mouse without hitting any cat
- - [ ] The game keeps generating cats 
- - [ ] The speed gets faster slowly as the ply duration gets longer(more challenge)
+In **Cat Chaser**, 
+ - [ ] User navigates ``Mouse`` with their mouse avoiding ``Cats``' legs and cat's faces.
+ - [ ] ``Mouse`` can jump by clicking the mouse
+ - [ ] The game continues until ``Mouse`` hits one of ``Cats`` or their legs
+ - [ ] The game keeps generating ``Cats`` until the game is over
+ - [ ] The speed gets faster as the play duration gets longer
  
 In addition(as a bonus), user has an option to be a cat to chase after mouse. 
   - [ ] User clicks the mouse to catch the mouse.
