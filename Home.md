@@ -7,7 +7,6 @@
 ## Wireframes 
 * [Wire frames & File structure](https://github.com/aracpyon/cat-chaser/wiki/Wire-Frames-&-File-Structure)
 
-***
 ## Architecture and Technology 
 * canvas HTML
 * threejs.org
